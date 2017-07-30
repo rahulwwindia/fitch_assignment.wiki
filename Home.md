@@ -1,15 +1,29 @@
- Messaging Service
+  # Messaging Service
+
 **What is Messaging Service**
 
 Messaging service is restful webservice that use to add and retrieve messages in queue,project uses PriorityQueue to manage the order of retrieval based on message priority.
+
 **Retrieve message:**
-Requested send message type and the instance should return the highest priority message of that type in FIFO order.  So, in order of evaluation, the returned message order as below.
+
+Requester send message type, the webservice check the queue and return back with the highest priority message in FIFO order.So, in order of evaluation, the returned message order as below.
 	1.  message type
 	2.  message priority
 	3.  message order
-After retrival the selected message get deleted from the store and the message string and completion callback return.
 
-Add Message : 
+Example : If there are two messages in queue for type red as below
+* Messsage : "I love Red color", type : red , priority=1
+* Messsage : ""Red is the ultimate cure for sadness."", type : red , priority=2
+
+Requester send the message type in this case "red" and response for the request as below
+
+* Messsage : "I love Red color"
+
+And if the priority of the both the message are same, then messaging service send  the response in FIFO order.
+After retrieval the selected message get deleted from the store and the message string and completion callback return.
+
+**Add Message : **
+
 User consume restful webservice to add the message in the queue, requested input in JSON format please refer the Testing guidling for more details.
 Valid request messages that consist of:
 	1.  a message string
