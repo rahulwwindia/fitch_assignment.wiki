@@ -15,7 +15,7 @@ Example : If there are two messages in queue for type red as below
 * Messsage : "I love Red color", type : red , priority=1
 * Messsage : ""Red is the ultimate cure for sadness."", type : red , priority=2
 
-Requester send the message type in this case "red", as the first message has highest priority then it get served first and the response for the request as below
+Requester send the message type in this case "red", as the first message has highest priority, so it get served first and the response for the request as below
 
 * Messsage : "I love Red color"
 
@@ -27,9 +27,14 @@ After retrieval the selected message get deleted from the store and the message 
 User consume restful webservice to add the messages in the queue, requested input in JSON format, please refer the Testing guideline for more details.
 
 Valid request messages that consist of:
+
 	1.  a message string
 	2.  a completion callback 
 	3.  a message type (valid values: ['red', 'yellow', 'blue'])
 	4.  a message priority (valid values: [1, 2, 3])
+
+**Valid Message**
+* a message type (valid values: ['red', 'yellow', 'blue'])
+* a message priority (valid values: [1, 2, 3])
 
  
