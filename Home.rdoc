@@ -1,4 +1,4 @@
-                                                 # Messaging Service
+ = = = = Messaging Service
 **Introduction**
 Messaging service is restful webservice that use to add and retrieve messages in queue,project uses PriorityQueue to manage the order of retrieval based on message priority.
 **Retrieve message:**
