@@ -36,5 +36,3 @@ Valid request messages that consist of:
 **Valid Message**
 * a message type (valid values: ['red', 'yellow', 'blue'])
 * a message priority (valid values: [1, 2, 3])
-
- 
