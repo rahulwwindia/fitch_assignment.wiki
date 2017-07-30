@@ -1,4 +1,4 @@
-# Testing Guideline
+[Test/help/junit_test.png](Test/help/junit_test.png)# Testing Guideline
 
 **Deploy**
 Deploy the application on server and restart the server.
