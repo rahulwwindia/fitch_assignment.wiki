@@ -7,6 +7,7 @@ Messaging service is restful webservice that use to add and retrieve messages in
 **Retrieve message:**
 
 Requester send message type, the webservice check the queue and return back with the highest priority message in FIFO order.So, in order of evaluation, the returned message order as below.
+
 	1.  message type
 	2.  message priority
 	3.  message order
